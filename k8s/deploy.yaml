@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: react-app-10
+  labels:
+    app: react-app-10
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: react-app-10
+  template:
+    metadata:
+      labels:
+        app: react-app-10
+    spec:
+      containers:
+      - name: react-app-10
+        image: thakkarpurvesh/react-app-10:latest
+        ports:
+        - containerPort: 80
